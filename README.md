@@ -6,4 +6,4 @@ Oynamak için: https://komutanleo.github.io/son-fener/
 
 Birlikte oynamak için biriniz **Oda kur** der, öteki 4 harfli kodu yazıp **Katıl** der.
 
-Kullanılan kütüphaneler: three.js (MIT), PeerJS (MIT).
+Kullanılan kütüphaneler: three.js (MIT).
